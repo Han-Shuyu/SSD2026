@@ -15,6 +15,8 @@ This is a microrepository to excecise pull request in github (2026ver)
 
   * Hello! This is Thomas!
   * Enjoy coding!
+ 
+  * AI coding providers I enjoy using: Codex and Antigravity!
 
   * Greetings from Ikoma!
   * Hello!
